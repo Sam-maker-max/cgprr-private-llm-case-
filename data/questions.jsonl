@@ -1,0 +1,40 @@
+{"question": "What is the state quota tuition fee at Ganga Valley Medical College for 2026-27?", "gold_docs": ["FEE-GVMC-2026-27"], "gold_values": [1140000], "answerable": true}
+{"question": "Management quota fee at SIMS Kolkata in 2025-26?", "gold_docs": ["FEE-SIMS-2025-26"], "gold_values": [1240000], "answerable": true}
+{"question": "Hostel fee for Aravalli Medical College 2026-27", "gold_docs": ["FEE-AMC-2026-27"], "gold_values": [145000], "answerable": true}
+{"question": "What was the security deposit at KCMC Bhubaneswar for session 2025-26?", "gold_docs": ["FEE-KCMC-2025-26"], "gold_values": [30000], "answerable": true}
+{"question": "How much is the tuition fee at Marina Bay Medical College, Chennai?", "gold_docs": ["FEE-MBMC-2026-27"], "gold_values": [1325000, 1990000], "answerable": true}
+{"question": "Vindhya Medical College management quota tuition 2026-27", "gold_docs": ["FEE-VMC-2026-27"], "gold_values": [1440000], "answerable": true}
+{"question": "What is the bond amount for private medical colleges in Haryana?", "gold_docs": ["BOND-HR-2026-27"], "gold_values": [1000000], "answerable": true}
+{"question": "How many years of service does the West Bengal bond require?", "gold_docs": ["BOND-WB-2026-27"], "gold_values": [3], "answerable": true}
+{"question": "Bihar service bond amount", "gold_docs": ["BOND-BR-2026-27"], "gold_values": [1500000], "answerable": true}
+{"question": "Odisha bond penalty amount", "gold_docs": ["BOND-OD-2026-27"], "gold_values": [2000000], "answerable": true}
+{"question": "Hostel fee at Ganga Valley Medical College in 2025-26?", "gold_docs": ["FEE-GVMC-2025-26"], "gold_values": [110000], "answerable": true}
+{"question": "Security deposit at Marina Bay Medical College 2025-26", "gold_docs": ["FEE-MBMC-2025-26"], "gold_values": [100000], "answerable": true}
+{"question": "Bond for the private college in Gurugram, 2026-27", "gold_docs": ["BOND-HR-2026-27"], "gold_values": [1000000], "answerable": true}
+{"question": "State quota fee at Aravalli Medical College for 2025-26?", "gold_docs": ["FEE-AMC-2025-26"], "gold_values": [960000], "answerable": true}
+{"question": "Tuition fee state quota at Sundarban Institute 2026-27", "gold_docs": ["FEE-SIMS-2026-27"], "gold_values": [825000], "answerable": true}
+{"question": "Management quota fee KCMC 2025-26", "gold_docs": ["FEE-KCMC-2025-26"], "gold_values": [1120000], "answerable": true}
+{"question": "GVMC Patna ka 2026-27 me management quota fees kitna hai?", "gold_docs": ["FEE-GVMC-2026-27"], "gold_values": [1680000], "answerable": true}
+{"question": "Haryana me bond kitne ka hai?", "gold_docs": ["BOND-HR-2026-27"], "gold_values": [1000000], "answerable": true}
+{"question": "Vindhya Medical College Bhopal ki hostel fees kitni hai 2025-26 mein?", "gold_docs": ["FEE-VMC-2025-26"], "gold_values": [105000], "answerable": true}
+{"question": "Aravalli medical college ka jamanat kitna hai?", "gold_docs": ["FEE-AMC-2026-27"], "gold_values": [75000], "answerable": true}
+{"question": "Bihar mein bond kitne saal ka hai?", "gold_docs": ["BOND-BR-2026-27"], "gold_values": [2], "answerable": true}
+{"question": "KCMC ki rajya quota fees 2026-27 kya hai?", "gold_docs": ["FEE-KCMC-2026-27"], "gold_values": [730000], "answerable": true}
+{"question": "Bhubaneswar wale college mein chhatravas ka kharcha 2025-26 kitna hai?", "gold_docs": ["FEE-KCMC-2025-26"], "gold_values": [84000], "answerable": true}
+{"question": "Vindhya medical college ka state quota fee 2026-27 kitna hai?", "gold_docs": ["FEE-VMC-2026-27"], "gold_values": [895000], "answerable": true}
+{"question": "SIMS Kolkata er hostel fee koto 2025-26 e?", "gold_docs": ["FEE-SIMS-2025-26"], "gold_values": [96000], "answerable": true}
+{"question": "Poschimbongo te bond er taka koto?", "gold_docs": ["BOND-WB-2026-27"], "gold_values": [500000], "answerable": true}
+{"question": "Sundarban medical college e management quota fee koto 2026-27?", "gold_docs": ["FEE-SIMS-2026-27"], "gold_values": [1310000], "answerable": true}
+{"question": "Odisha te bond koto bochor er?", "gold_docs": ["BOND-OD-2026-27"], "gold_values": [2], "answerable": true}
+{"question": "Marina Bay medical college er security deposit koto taka 2026-27?", "gold_docs": ["FEE-MBMC-2026-27"], "gold_values": [100000], "answerable": true}
+{"question": "GVMC te 2026-27 e state quota te puro MBBS er total khoroch koto, 4.5 bochor tuition dhore?", "gold_docs": ["FEE-GVMC-2026-27"], "gold_values": [5130000], "answerable": true}
+{"question": "What is the tuition fee at AIIMS New Delhi?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "What will the GVMC fee be in 2027-28?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "NRI quota fee at SIMS Kolkata 2026-27?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "What is the bond amount in Kerala?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "What was the closing rank at Aravalli Medical College last year?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "KCMC hostel fee for 2024-25?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "Kerala ke kisi private college ki fees kitni hai?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "Marina Bay medical college e NRI fee koto?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "Which college should I choose with rank 45,000?", "gold_docs": [], "gold_values": [], "answerable": false}
+{"question": "What is the cut-off for MBMC Chennai state quota 2026?", "gold_docs": [], "gold_values": [], "answerable": false}
